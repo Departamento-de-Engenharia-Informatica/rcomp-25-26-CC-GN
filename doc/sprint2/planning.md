@@ -1,6 +1,6 @@
 RCOMP 2025-2026 Project 1 - Sprint 2 planning
 ===========================================
-### Sprint master: 222222 ###
+### Sprint master: 2222222 ###
 (This file is to be created/edited by the sprint master only)
 # 1. Sprint's backlog #
 (Copy here a summary of the provided sprint's backlog)
